@@ -6,7 +6,7 @@
 4. Implementar cliente Unity mobile e Quest OpenXR; validar desempenho no Quest 3 físico.
 5. Implementar classificação, seleção de piloto e telemetria.
 6. Testar reconexão, atraso, dados ausentes e conforto VR.
-7. Validar direitos e custos; piloto ao vivo somente após autorização adequada.
+7. Validar direitos e custos; integrar e validar o modo ao vivo após autorização adequada, antes do lançamento do MVP.
 
 Critérios de aceite do MVP: instalar ambos os APKs, reproduzir sessão histórica sincronizada, exibir posições e telemetria disponíveis sem inventar dados, pausar e buscar no replay, identificar falhas de conexão e medir desempenho.
 
@@ -14,3 +14,6 @@ Decisões pendentes: versões exatas dos SDKs, fornecedor de dados ao vivo, hosp
 
 ## Escopo confirmado
 O MVP contém exclusivamente modo mesa, com circuito 3D, carros realistas, identificação por bandeira e nome, zoom, rotação e seleção para telemetria. Câmeras espectador, perseguição e cockpit ficam fora do MVP. Validar legibilidade dos rótulos e desempenho no Quest 3 e Android.
+
+## Critério adicional obrigatório do MVP
+Entregar live e replay no mesmo modo mesa. Replay é marco técnico inicial; o lançamento requer validação do live, direitos de dados e cobertura de circuitos definida. Testar sessão indisponível, reconexão e indicação de atraso.
