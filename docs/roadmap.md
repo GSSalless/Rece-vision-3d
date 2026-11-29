@@ -17,3 +17,6 @@ O MVP contém exclusivamente modo mesa, com circuito 3D, carros realistas, ident
 
 ## Critério adicional obrigatório do MVP
 Entregar live e replay no mesmo modo mesa. Replay é marco técnico inicial; o lançamento requer validação do live, direitos de dados e cobertura de circuitos definida. Testar sessão indisponível, reconexão e indicação de atraso.
+
+## Aceite adicional do MVP — Quest 3
+Passthrough, maquete fixa no espaço, altura ajustável por pinça, visualização caminhando ao redor e painéis de classificação/telemetria. Testar perda de tracking, reposicionamento e conforto. Realidade mista não pode ser adiada para fase posterior.
