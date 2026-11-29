@@ -48,3 +48,6 @@ Replay gratuito sem cadastro. Solicitar cadastro ao acessar live. Iniciar sete d
 
 ## Sessões confirmadas no MVP
 Treinos livres, classificação, classificação Sprint, Sprint e corrida principal, em live e replay conforme cobertura autorizada. Não pressupor que todas as etapas têm Sprint. Separar protótipo privado de lançamento comercial; testar primeiro no Quest 3 do fundador. Licenciamento e preço ficam pendentes, sem contratar fornecedor comercial nesta fase.
+
+## Internacionalização — decisão confirmada
+MVP em português brasileiro, inglês e espanhol. Detectar idioma do dispositivo na primeira abertura e permitir alteração nas configurações, persistindo a escolha. Proposta técnica: Unity Localization, tabelas de strings e formatos locais; inglês como fallback para idiomas não suportados. Não traduzir nomes próprios de pilotos. Localizar menus, mensagens, erros, acessibilidade e informações comerciais. Testar ausência de traduções, textos longos e mudança de idioma em Android e Quest.
