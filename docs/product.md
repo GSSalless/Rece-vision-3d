@@ -54,3 +54,6 @@ MVP em português brasileiro, inglês e espanhol. Detectar idioma do dispositivo
 
 ## Circuitos sob demanda — decisão confirmada
 Começar com um único circuito real (Interlagos como referência proposta). Aplicativo inicial leve; baixar circuito ao selecionar sessão, exibir progresso, permitir cancelar/repetir, reutilizar cache e excluir nas configurações. Atualizar modelos individualmente. Sessões de circuitos não disponíveis devem indicar indisponibilidade; não prometer cobertura integral ao vivo no primeiro protótipo. Expandir catálogo progressivamente.
+
+## Painel administrativo — MVP confirmado
+Aplicação web React + TypeScript integrada ao backend Fastify. Gerenciar circuitos e versões de assets, sessões live/replay, estado dos provedores (latência, consumo, erros), usuários e direitos de acesso, testes e assinaturas, usuários simultâneos, downloads e saúde do servidor. Feature flags para habilitar/desabilitar funções. Autenticação administrativa, RBAC, auditoria de alterações, segredos somente no servidor e métricas agregadas. Não expor dados pessoais desnecessários. Critérios de aceite: publicar circuito versionado, habilitar sessão, consultar estado da ingestão, verificar acesso de usuário e alterar flag com auditoria. Proposta técnica: começar com operações essenciais, sem analytics avançado.
