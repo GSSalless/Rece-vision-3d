@@ -20,3 +20,6 @@ Sessão, circuito, piloto, amostra de posição (timestamp, x, y, z, fonte), tel
 
 ## Circuitos
 Converter coordenadas para referencial local em metros; alinhar amostras ao traçado e validar altitude, escala e sentido. Dados de elevação públicos não garantem precisão de engenharia. Interpolar posições com buffer ajustável e indicar atraso/estimativas. Meta inicial: 72 FPS no Quest, a validar; mobile 30–60 FPS conforme dispositivo.
+
+## Decisão confirmada: geração semiautomática de circuitos reais
+Desenvolver o pipeline reutilizável diretamente sobre um circuito real, sem circuito fictício intermediário. Interlagos é a referência inicial proposta. Importar traçado, relevo e geometria disponível; converter para coordenadas locais; gerar malha da pista e terreno; permitir correção manual de largura, zebras, boxes, elevações e acabamento; alinhar telemetria histórica; exportar assets Unity e metadados versionados. Validar escala, continuidade, alinhamento, desempenho e licenças. Não presumir que dados públicos contêm todos os detalhes. Expandir para outros circuitos pelo mesmo pipeline; cobertura necessária ao lançamento ainda pendente.
