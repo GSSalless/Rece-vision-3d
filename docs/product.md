@@ -69,3 +69,6 @@ Estética minimalista espacial, painéis translúcidos, cantos arredondados, tip
 
 ## Seleção e acompanhamento de piloto — decisão confirmada
 Classificação à esquerda no estilo transmissão; selecionar qualquer nome destaca imediatamente o carro correspondente na maquete e abre telemetria à direita. Disponibilizar botão de foco/zoom à direita para aproximar e acompanhar o piloto mantendo perspectiva de mesa. Não iniciar zoom automaticamente ao selecionar. Proposta de interação: botão voltar à visão geral e cancelar acompanhamento; seleção única, toque direto no carro também permitido. No Quest, manter maquete ancorada e evitar movimento artificial da cabeça/câmera; foco por ampliação ou destaque local, a validar no protótipo. Se posição indisponível, informar e não inventar localização. Testar seleção, troca de piloto, zoom, retorno, classificação dinâmica e perda de dados. Não implementar câmera de perseguição ou cockpit no MVP.
+
+## Clima — decisão confirmada
+Efeitos visuais de chuva, pista molhada e iluminação dinâmica baseada em clima ficam fora do MVP para acelerar a entrega. Não bloquear o protótipo por esses efeitos.
