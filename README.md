@@ -5,7 +5,7 @@ An independent experimental 3D and VR motorsport race visualization project usin
 **Status:** planning and technical validation; no working application yet.
 
 ## Vision
-Watch a miniature 3D circuit, choose trackside viewpoints, or follow a driver with available telemetry. Start with a historical replay at Interlagos before exploring live data.
+The MVP focuses exclusively on a miniature 3D circuit with realistic cars, driver names and nationality flags, zoom, rotation and selectable telemetry. Trackside, chase and cockpit cameras are deferred. Start with a historical replay at Interlagos before exploring live data.
 
 ## Proposed technology
 Unity 6 LTS / C# / URP / OpenXR; Blender and geospatial elevation data; Node.js / TypeScript / Fastify / WebSocket; PostgreSQL/PostGIS; Docker and GitHub Actions. OpenF1 is the initial data candidate.
