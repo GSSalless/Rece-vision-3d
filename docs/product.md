@@ -24,3 +24,6 @@ Não afiliado à Fórmula 1. Verificar licenças, marcas, dados, mapas e redistr
 
 ## Requisitos confirmados pelo fundador — MVP
 Circuito 3D com relevo, carros realistas, bandeira da nacionalidade e nome do piloto acima de cada carro. Interface limpa, zoom, rotação e seleção individual. Ao selecionar, mostrar velocidade e demais dados disponíveis; ocultar detalhes quando não selecionado. Não inventar telemetria. Formato do nome e comportamento de sobreposição ainda a definir. Android e Quest 3. Não implementar espectador, perseguição ou cockpit no MVP. Fidelidade de pinturas e marcas condicionada a direitos de uso.
+
+## Decisão confirmada — Live e Replay
+Ambos são requisitos do MVP de lançamento. Replay histórico é a primeira etapa de implementação, não o limite do MVP. Sem sessão ao vivo, oferecer replay acessível para experimentar o produto. Compartilhar motor 3D e esquema de dados; no replay, pausa, busca temporal e velocidade; no live, indicar atraso, conexão e indisponibilidade. A cobertura de circuitos ao vivo ainda precisa ser definida. Acesso e redistribuição de dados ao vivo são bloqueadores de lançamento, não motivo para simular dados como reais.
