@@ -27,3 +27,6 @@ Circuito 3D com relevo, carros realistas, bandeira da nacionalidade e nome do pi
 
 ## Decisão confirmada — Live e Replay
 Ambos são requisitos do MVP de lançamento. Replay histórico é a primeira etapa de implementação, não o limite do MVP. Sem sessão ao vivo, oferecer replay acessível para experimentar o produto. Compartilhar motor 3D e esquema de dados; no replay, pausa, busca temporal e velocidade; no live, indicar atraso, conexão e indisponibilidade. A cobertura de circuitos ao vivo ainda precisa ser definida. Acesso e redistribuição de dados ao vivo são bloqueadores de lançamento, não motivo para simular dados como reais.
+
+## Direção visual confirmada — maquete realista
+O MVP deve apresentar uma maquete viva do circuito real, incluindo pista, relevo, zebras, boxes, arquibancadas, vegetação e edificações relevantes. Priorizar fidelidade reconhecível e interface limpa. Usar níveis de detalhe, instanciamento e iluminação otimizada conforme testes Android e Quest 3. Detalhes não disponíveis em fontes confiáveis devem ser tratados como aproximações visuais; marcas e assets sujeitos a direitos. Critério de aceite: circuito reconhecível, carros e rótulos legíveis e navegação fluida no hardware alvo. Não sacrificar estabilidade para obter detalhes decorativos.
