@@ -3,9 +3,8 @@
 RaceVision 3D é uma experiência independente de visualização de corridas com telemetria real, inicialmente voltada a fãs de automobilismo e realidade virtual.
 
 ## Experiências
-- Mesa 3D: circuito completo, carros, classificação e seleção de piloto.
-- Espectador: câmeras em pontos do circuito.
-- Acompanhamento: câmera seguindo um carro, painel de telemetria; não promete reproduzir imagens onboard reais.
+- MVP: exclusivamente modo mesa 3D.
+- Espectador, perseguição e cockpit: versões posteriores.
 
 ## Telas propostas
 1. Seleção de sessão: histórico ou ao vivo, quando disponível.
@@ -17,8 +16,11 @@ RaceVision 3D é uma experiência independente de visualização de corridas com
 No Quest, priorizar mesa estável, controles por raio e câmera estacionária; movimento artificial opcional.
 
 ## MVP
-Interlagos, uma sessão histórica, todos os carros com dados disponíveis, modelos genéricos, replay sincronizado, câmera livre/mesa, classificação e seleção de piloto. Android e Quest com builds distintos. Depois validar ingestão ao vivo e ampliar circuitos.
+Interlagos, uma sessão histórica, todos os carros com dados disponíveis, carros visualmente realistas conforme direitos de uso, replay sincronizado, exclusivamente modo mesa, classificação e seleção de piloto. Android e Quest com builds distintos. Depois validar ingestão ao vivo e ampliar circuitos.
 Fora do MVP: multiplayer, iOS, modelos licenciados e transmissão audiovisual.
 
 ## Restrições
 Não afiliado à Fórmula 1. Verificar licenças, marcas, dados, mapas e redistribuição comercial antes de lançar. Não publicar segredos nem dados brutos sem autorização.
+
+## Requisitos confirmados pelo fundador — MVP
+Circuito 3D com relevo, carros realistas, bandeira da nacionalidade e nome do piloto acima de cada carro. Interface limpa, zoom, rotação e seleção individual. Ao selecionar, mostrar velocidade e demais dados disponíveis; ocultar detalhes quando não selecionado. Não inventar telemetria. Formato do nome e comportamento de sobreposição ainda a definir. Android e Quest 3. Não implementar espectador, perseguição ou cockpit no MVP. Fidelidade de pinturas e marcas condicionada a direitos de uso.
