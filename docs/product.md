@@ -30,3 +30,6 @@ Ambos são requisitos do MVP de lançamento. Replay histórico é a primeira eta
 
 ## Direção visual confirmada — maquete realista
 O MVP deve apresentar uma maquete viva do circuito real, incluindo pista, relevo, zebras, boxes, arquibancadas, vegetação e edificações relevantes. Priorizar fidelidade reconhecível e interface limpa. Usar níveis de detalhe, instanciamento e iluminação otimizada conforme testes Android e Quest 3. Detalhes não disponíveis em fontes confiáveis devem ser tratados como aproximações visuais; marcas e assets sujeitos a direitos. Critério de aceite: circuito reconhecível, carros e rótulos legíveis e navegação fluida no hardware alvo. Não sacrificar estabilidade para obter detalhes decorativos.
+
+## Escala dinâmica dos carros — decisão confirmada
+Ampliar visualmente os carros quando a câmera estiver distante e retornar suavemente à escala real ao aproximar. Alterar apenas a representação visual, nunca coordenadas, velocidade, classificação ou geometria da pista. Ancorar cada modelo no ponto de posição real. Usar interpolação contínua, limites configuráveis e rótulos legíveis; testar sobreposição de carros próximos. Critérios de aceite: transição sem saltos, escala real de perto e identificação facilitada de longe. Limites e curva de escala serão calibrados no protótipo.
