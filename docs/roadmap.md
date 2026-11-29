@@ -1,0 +1,13 @@
+# Roadmap
+
+1. Validar APIs: OpenF1 histórico, cobertura, frequência, coordenadas, termos, custo e latência do plano ao vivo. FastF1 como alternativa de pesquisa histórica; feed oficial não documentado apenas para investigação autorizada, sem dependência de produção.
+2. Prototipar Interlagos com traçado e relevo; testar alinhamento e escala.
+3. Construir replay determinístico e adaptador de telemetria com fixtures sintéticas.
+4. Implementar cliente Unity mobile e Quest OpenXR; validar desempenho no Quest 3 físico.
+5. Implementar classificação, seleção de piloto e telemetria.
+6. Testar reconexão, atraso, dados ausentes e conforto VR.
+7. Validar direitos e custos; piloto ao vivo somente após autorização adequada.
+
+Critérios de aceite do MVP: instalar ambos os APKs, reproduzir sessão histórica sincronizada, exibir posições e telemetria disponíveis sem inventar dados, pausar e buscar no replay, identificar falhas de conexão e medir desempenho.
+
+Decisões pendentes: versões exatas dos SDKs, fornecedor de dados ao vivo, hospedagem, licença do código, design visual, modelo comercial e orçamento.
