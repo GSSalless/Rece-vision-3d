@@ -23,3 +23,6 @@ Converter coordenadas para referencial local em metros; alinhar amostras ao tra�
 
 ## Decisão confirmada: geração semiautomática de circuitos reais
 Desenvolver o pipeline reutilizável diretamente sobre um circuito real, sem circuito fictício intermediário. Interlagos é a referência inicial proposta. Importar traçado, relevo e geometria disponível; converter para coordenadas locais; gerar malha da pista e terreno; permitir correção manual de largura, zebras, boxes, elevações e acabamento; alinhar telemetria histórica; exportar assets Unity e metadados versionados. Validar escala, continuidade, alinhamento, desempenho e licenças. Não presumir que dados públicos contêm todos os detalhes. Expandir para outros circuitos pelo mesmo pipeline; cobertura necessária ao lançamento ainda pendente.
+
+## Quest 3 — realidade mista obrigatória
+Usar OpenXR e extensões Meta compatíveis para passthrough, hand tracking, pinch e ancoragem espacial. Maquete world-locked durante a sessão; manipulação explícita por gesto, sem mover junto à cabeça. Oferecer controles alternativos, reposicionamento e recuperação de tracking. Não acessar imagens da sala além do necessário; respeitar permissões e limites físicos. Persistência de âncora entre sessões ainda não definida. Validar SDK e desempenho em hardware físico.
