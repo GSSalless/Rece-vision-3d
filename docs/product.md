@@ -45,3 +45,6 @@ Replay gratuito permanentemente; live com sete dias gratuitos de experimentaçã
 
 ## Ativação do teste — decisão confirmada
 Replay gratuito sem cadastro. Solicitar cadastro ao acessar live. Iniciar sete dias corridos somente no primeiro acesso bem-sucedido a uma sessão ao vivo, não na instalação, cadastro ou tentativa frustrada. Backend registra início e expiração por conta de forma idempotente; reinstalação não reinicia teste. Após expiração, live exige assinatura e replay continua gratuito. Proposta técnica: mostrar prazo restante e não cobrar automaticamente sem consentimento. Validar integração com regras das lojas.
+
+## Sessões confirmadas no MVP
+Treinos livres, classificação, classificação Sprint, Sprint e corrida principal, em live e replay conforme cobertura autorizada. Não pressupor que todas as etapas têm Sprint. Separar protótipo privado de lançamento comercial; testar primeiro no Quest 3 do fundador. Licenciamento e preço ficam pendentes, sem contratar fornecedor comercial nesta fase.
