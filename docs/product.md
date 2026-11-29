@@ -63,3 +63,6 @@ Exibir composto e idade dos pneus, diferenças de tempo, melhor volta, históric
 
 ## Áudio — opção B confirmada
 MVP com áudio espacial 3D dos motores, sintetizado ou baseado em assets licenciados, controlado por RPM, velocidade e posição disponíveis. Não reproduzir áudio da transmissão. Volume independente e opção de silenciar. Proposta técnica: Unity AudioSource espacial e priorização de fontes próximas, com suavização e limite de vozes para desempenho. Sincronizar com relógio de apresentação; pausar no replay e tratar telemetria ausente sem alegar fidelidade sonora real. Testar Quest e Android. Efeitos ambientais e alertas sonoros ficam fora do MVP.
+
+## Identidade visual — opção C confirmada
+Estética minimalista espacial, painéis translúcidos, cantos arredondados, tipografia limpa e poucos elementos simultâneos. Priorizar a maquete e a legibilidade sobre decoração; evitar neon e excesso de informação. Adaptar transparência e contraste ao passthrough e ao Android; oferecer fundo mais opaco quando necessário. Proposta técnica: tokens compartilhados de tipografia, espaçamento, cores semânticas e estados de interação; não depender apenas de cor para sinalizar eventos. Validar leitura à distância, textos localizados e alvos de interação por toque/pinça. Paleta, fonte e medidas exatas pendentes de protótipo visual.
