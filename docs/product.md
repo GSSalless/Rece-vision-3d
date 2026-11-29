@@ -33,3 +33,6 @@ O MVP deve apresentar uma maquete viva do circuito real, incluindo pista, relevo
 
 ## Escala dinâmica dos carros — decisão confirmada
 Ampliar visualmente os carros quando a câmera estiver distante e retornar suavemente à escala real ao aproximar. Alterar apenas a representação visual, nunca coordenadas, velocidade, classificação ou geometria da pista. Ancorar cada modelo no ponto de posição real. Usar interpolação contínua, limites configuráveis e rótulos legíveis; testar sobreposição de carros próximos. Critérios de aceite: transição sem saltos, escala real de perto e identificação facilitada de longe. Limites e curva de escala serão calibrados no protótipo.
+
+## Interface e realidade mista — decisão confirmada
+HUD: topo com GP, volta, status e live/atraso; esquerda classificação recolhível; centro maquete; direita telemetria somente ao selecionar; base controles de visualização e replay. No Quest 3, realidade mista com passthrough é requisito do MVP: usuário vê a sala e TV física, posiciona maquete virtual em mesa ou altura ajustável, caminha ao redor e usa gestos de pinça. Painéis flutuantes recolhíveis. Não capturar nem retransmitir TV. Ajuste de posição, altura, rotação e escala são proposta de interação; validar ergonomia.
