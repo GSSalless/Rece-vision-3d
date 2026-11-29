@@ -11,3 +11,6 @@
 Critérios de aceite do MVP: instalar ambos os APKs, reproduzir sessão histórica sincronizada, exibir posições e telemetria disponíveis sem inventar dados, pausar e buscar no replay, identificar falhas de conexão e medir desempenho.
 
 Decisões pendentes: versões exatas dos SDKs, fornecedor de dados ao vivo, hospedagem, licença do código, design visual, modelo comercial e orçamento.
+
+## Escopo confirmado
+O MVP contém exclusivamente modo mesa, com circuito 3D, carros realistas, identificação por bandeira e nome, zoom, rotação e seleção para telemetria. Câmeras espectador, perseguição e cockpit ficam fora do MVP. Validar legibilidade dos rótulos e desempenho no Quest 3 e Android.
